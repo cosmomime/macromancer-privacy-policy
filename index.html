@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macromancer Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0E1017; color: #E8EAF2; line-height: 1.65; margin: 0; padding: 28px 18px; }
+    main { max-width: 760px; margin: 0 auto; background: #161925; border: 1px solid #262B3E; border-radius: 16px; padding: 28px 24px; }
+    h1 { margin-top: 0; font-size: 1.75rem; color: #FFFFFF; }
+    h2 { margin-top: 1.8rem; font-size: 1.15rem; color: #B49CFF; }
+    p, li { color: #C7CBD9; font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .meta { color: #8E95AE; font-size: 0.9rem; margin-bottom: 20px; }
+    a { color: #B49CFF; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Macromancer Privacy Policy</h1>
+    <p class="meta"><strong>Effective date:</strong> December 29, 2026 &middot; <strong>Developer:</strong> COSMOMIME &middot; <strong>Contact:</strong> <a href="mailto:cosmomime@gmail.com">cosmomime@gmail.com</a></p>
+
+    <p>Macromancer is an Android auto clicker and automation app that lets you record, build, and run visual macros and phone routines. This policy explains what data the app accesses on your device, what stays strictly local, and how optional in-app monetization services work.</p>
+
+    <h2>1. The Short Version</h2>
+    <ul>
+      <li><strong>Your macros, screenshots, colors, text, and on-device OCR stay 100% on your phone.</strong> They are never uploaded to our servers and never shared with ad networks or third parties.</li>
+      <li><strong>No account is required</strong> to use Macromancer.</li>
+      <li><strong>Internet access</strong> is used only inside the app's own screens for Google Play Billing (PRO upgrades), optional opt-in Rewarded Videos (via Appodeal Mediation), and the optional text-only AI Script Builder when you tap Generate or Fix. Ads never appear on the floating panel or over other apps.</li>
+    </ul>
+
+    <h2>2. Android Accessibility Service</h2>
+    <p>Android requires an Accessibility service for an app to perform automated taps, swipes, and gestures on your behalf. Macromancer uses the Accessibility service only to:</p>
+    <ul>
+      <li>Perform the taps, swipes, system button presses, and typing inside macros you create or import.</li>
+      <li>Inspect the screen only while a macro is playing or while you pick a picture, spot, area, or color to find visual targets, colors, on-screen text views, or on-device OCR text.</li>
+      <li>Display the floating control panel over other apps.</li>
+      <li>Only for triggers you explicitly enable: check which app opens in the foreground or compare incoming notification text locally against your trigger keyword. That comparison happens in memory on your phone and is never saved or transmitted.</li>
+    </ul>
+    <p>Macromancer never reads the screen when no macro is running and you are not picking a target. You can disable the Accessibility service at any time in Android Settings.</p>
+
+    <h2>3. On-Device Game OCR &amp; Fast Screen Reading</h2>
+    <ul>
+      <li><strong>On-Device Game OCR</strong> uses Google ML Kit's local Latin text recognition model to read text drawn inside apps or games directly on your phone. No screenshots or recognized text are sent over the internet.</li>
+      <li><strong>Fast Screen Reading</strong> (MediaProjection) is optional and requires Android's system consent dialog every time you enable it. Captured frames are processed in memory on your device and immediately discarded.</li>
+    </ul>
+
+    <h2>4. Data Stored Locally on Your Phone</h2>
+    <p>Your macros, cropped template pictures, custom taught fonts, script settings, saved script values, and recent run logs are stored in the app's private storage on your phone. Uninstalling Macromancer deletes this data. When you explicitly use Share or Back up everything, Macromancer exports a file to the destination you choose (triggers are automatically stripped from shared macro files).</p>
+
+    <h2>5. AI Script Builder (Text-Only &amp; Optional Custom API Key)</h2>
+    <ul>
+      <li>When you explicitly use <strong>AI Script Builder</strong> or <strong>Fix with AI</strong>, Macromancer sends only the text prompt you typed, picture filenames (not image files), and (in Fix mode) your script code and recent error log to generate or repair Macromancer JavaScript. <strong>No screenshots or Accessibility data are ever uploaded.</strong></li>
+      <li><strong>Managed AI:</strong> Routed through COSMOMIME's Cloudflare Worker to AI model providers solely to return the generated script. An anonymous random per-install ID is used only to enforce daily quotas.</li>
+      <li><strong>Custom API Key (BYOK):</strong> If you provide your own Gemini, Groq, OpenRouter, or custom OpenAI-compatible API key, it stays strictly on your device and connects directly to your chosen provider.</li>
+    </ul>
+
+    <h2>6. Purchases &amp; Optional Rewarded Ads</h2>
+    <ul>
+      <li><strong>Google Play Billing:</strong> If you purchase Macromancer PRO (Monthly, Yearly, or Lifetime), payment processing and purchase history are handled by Google Play. Macromancer only queries Google Play to verify your active PRO entitlement.</li>
+      <li><strong>Optional Rewarded Ads (Appodeal Mediation):</strong> On the free tier, Macromancer integrates the Appodeal SDK (with mediation partners including Google AdMob, AppLovin, BidMachine, Meta Audience Network, Unity Ads, and Vungle) strictly to serve opt-in Rewarded Videos inside the app when you tap Watch. These ad SDKs may collect standard advertising identifiers (such as Android Advertising ID), approximate IP-based location, device diagnostics, and ad interaction events under their respective privacy policies. Ad SDKs are completely isolated from Macromancer's Accessibility service and never receive screenshots, macro contents, or screen activity.</li>
+      <li><strong>PRO users</strong> see zero ads and the ad SDK is not initialized for PRO users.</li>
+    </ul>
+    <p>You can reset or delete your Android Advertising ID at any time in Android Settings &gt; Privacy &gt; Ads.</p>
+
+    <h2>7. Other Optional Permissions</h2>
+    <ul>
+      <li><strong>Notifications:</strong> Alarms and status messages from macros you run (such as Charge Alarm or AFK Safety Guard).</li>
+      <li><strong>Exact Alarms:</strong> Fires user-scheduled time triggers on the exact minute.</li>
+      <li><strong>Do Not Disturb &amp; Modify System Settings:</strong> Used only when you run routines like Night Mode or Auto Game Mode.</li>
+      <li><strong>Vibration:</strong> Optional short haptic buzz when a macro finishes.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>Macromancer is intended for users aged 13 and older and is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>9. Changes &amp; Contact</h2>
+    <p>If this policy changes, the updated version will be published on this page with a new effective date. For questions or privacy requests, contact <a href="mailto:cosmomime@gmail.com">cosmomime@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
